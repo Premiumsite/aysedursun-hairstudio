@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dursun Ayşe Hair Makeup Studio | Kartal Kuaför ve Güzellik</title>
+  <meta name="description" content="Kartal Cumhuriyet Mahallesi'nde saç boyama ombre keratin manikür makyaj topuz kaş ağda ve profesyonel kuaförlük hizmetleri Dursun Ayşe Hair Makeup Studio" />
+  <meta name="theme-color" content="#130b10" />
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BeautySalon",
+    "name":"Dursun Ayşe Hair Makeup Studio",
+    "telephone":"+905524387986",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Cumhuriyet İsmail Dede Cd No 29",
+      "addressLocality":"Kartal",
+      "addressRegion":"İstanbul",
+      "addressCountry":"TR"
+    },
+    "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"118"},
+    "sameAs":["https://www.instagram.com/aysehairbeauty/"]
+  }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+    :root{
+      --bg:#10090d;
+      --bg2:#1b1017;
+      --rose:#f4a6c9;
+      --rose2:#ff5ca8;
+      --gold:#e7c784;
+      --cream:#fff5eb;
+      --muted:#c9b8c1;
+      --line:rgba(255,255,255,.13);
+      --glass:rgba(255,255,255,.075);
+      --shadow:0 30px 90px rgba(0,0,0,.5);
+      --radius:28px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:'Manrope',sans-serif;
+      background:
+        radial-gradient(circle at 18% 14%, rgba(255,92,168,.23), transparent 34%),
+        radial-gradient(circle at 82% 0%, rgba(231,199,132,.18), transparent 30%),
+        linear-gradient(135deg,#090507 0%,#170c12 48%,#0b0609 100%);
+      color:var(--cream);
+      overflow-x:hidden;
+    }
+
+    body:before{
+      content:"";
+      position:fixed;inset:0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+      background-size:72px 72px;
+      mask-image:radial-gradient(circle at center, black, transparent 78%);
+      pointer-events:none;
+      z-index:-3;
+    }
+
+    .aurora{
+      position:fixed;inset:-20%;z-index:-4;filter:blur(55px);opacity:.85;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(255,92,168,.28), transparent 28%),
+        radial-gradient(circle at 78% 18%, rgba(231,199,132,.2), transparent 26%),
+        radial-gradient(circle at 55% 80%, rgba(156,76,255,.18), transparent 30%);
+      animation:floatAura 14s ease-in-out infinite alternate;
+    }
+    @keyframes floatAura{from{transform:translate3d(-2%,0,0) scale(1)}to{transform:translate3d(3%,-2%,0) scale(1.08)}}
+
+    .sparkles{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+    .sparkles span{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;box-shadow:0 0 16px #fff;opacity:.75;animation:twinkle 3s infinite ease-in-out}
+    @keyframes twinkle{0%,100%{opacity:.18;transform:scale(.8)}50%{opacity:1;transform:scale(1.7)}}
+
+    .cursorGlow{position:fixed;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(255,92,168,.16),transparent 62%);pointer-events:none;z-index:-2;transform:translate(-50%,-50%)}
+
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1180px,calc(100% - 36px));margin:auto}
+
+    .topbar{
+      position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:50;
+      width:min(1180px,calc(100% - 28px));
+      display:flex;align-items:center;justify-content:space-between;gap:18px;
+      padding:14px 16px;border:1px solid var(--line);border-radius:999px;
+      background:rgba(16,9,13,.58);backdrop-filter:blur(22px);box-shadow:0 20px 70px rgba(0,0,0,.34);
+      transition:.45s ease;
+    }
+    .topbar.hide{transform:translate(-50%,-120px);opacity:0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+    .brandMark{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--rose),var(--gold));color:#18080f;box-shadow:0 0 30px rgba(255,92,168,.35);font-family:'Cormorant Garamond';font-size:21px;font-weight:700}
+    nav{display:flex;align-items:center;gap:4px}
+    nav a{font-size:13px;color:#eadde4;padding:11px 13px;border-radius:999px;transition:.25s}
+    nav a:hover{background:rgba(255,255,255,.09);color:white}
+    .navCta{background:linear-gradient(135deg,var(--rose2),var(--gold));color:#1a0810!important;font-weight:800;box-shadow:0 0 26px rgba(255,92,168,.26)}
+
+    .hero{min-height:100vh;display:grid;align-items:center;padding:132px 0 80px;position:relative;overflow:hidden}
+    .heroGrid{display:grid;grid-template-columns:1.02fr .98fr;gap:42px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:10px 15px;border:1px solid rgba(255,255,255,.13);border-radius:999px;background:rgba(255,255,255,.06);color:#f6d8e7;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;backdrop-filter:blur(14px)}
+    .eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose2);box-shadow:0 0 18px var(--rose2)}
+    h1{font-family:'Cormorant Garamond',serif;font-size:clamp(56px,7.2vw,110px);line-height:.88;margin:24px 0 20px;letter-spacing:-.055em}
+    .gradientText{background:linear-gradient(110deg,#fff 0%,#ffd8ec 34%,#f4a6c9 58%,#e7c784 86%);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:220% auto;animation:textFlow 5s ease-in-out infinite alternate;text-shadow:0 0 42px rgba(255,92,168,.18)}
+    @keyframes textFlow{to{background-position:100% center}}
+    .heroLead{font-size:clamp(16px,1.45vw,21px);line-height:1.82;color:#e6d5dc;max-width:650px}
+    .ctaRow{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+    .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.14);font-weight:850;font-size:14px;overflow:hidden;transition:.28s ease;will-change:transform}
+    .btn:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent,rgba(255,255,255,.26),transparent);transform:translateX(-120%);transition:.6s}
+    .btn:hover:before{transform:translateX(120%)}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 18px 55px rgba(0,0,0,.35)}
+    .primary{background:linear-gradient(135deg,var(--rose2),#ffb1d5 55%,var(--gold));color:#18080f;border:0;box-shadow:0 0 36px rgba(255,92,168,.28)}
+    .secondary{background:rgba(255,255,255,.075);color:white;backdrop-filter:blur(16px)}
+
+    .heroCardWrap{position:relative;min-height:610px;perspective:1200px}
+    .portraitCard{
+      position:absolute;inset:18px 0 0 42px;border-radius:42px;overflow:hidden;min-height:570px;
+      background:
+        linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.7)),
+        url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=85') center/cover;
+      border:1px solid rgba(255,255,255,.16);box-shadow:var(--shadow);transform:rotateY(-7deg) rotateX(2deg);animation:cardFloat 7s ease-in-out infinite alternate;
+    }
+    @keyframes cardFloat{to{transform:rotateY(-3deg) rotateX(1deg) translateY(-12px)}}
+    .portraitCard:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 18%,rgba(255,92,168,.32),transparent 30%),linear-gradient(180deg,transparent 42%,rgba(10,4,8,.82))}
+    .serviceRibbon{position:absolute;left:8px;bottom:34px;right:28px;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .mini{padding:14px 12px;border-radius:20px;background:rgba(20,10,16,.58);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(18px)}
+    .mini strong{display:block;color:#fff;font-size:13px}.mini span{font-size:11px;color:#d8c6cd}
+    .ratingBadge{position:absolute;right:-4px;top:84px;z-index:3;padding:18px 20px;border-radius:26px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.17);backdrop-filter:blur(18px);box-shadow:0 24px 70px rgba(0,0,0,.38)}
+    .ratingBadge b{font-size:34px;color:#fff}.ratingBadge small{display:block;color:#e9c9d9;margin-top:3px}
+    .orbit{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(255,255,255,.08);animation:spin 18s linear infinite}.orbit.two{inset:80px 55px;animation-duration:24s;animation-direction:reverse}.orbit:before{content:"";position:absolute;top:9%;left:22%;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 22px var(--gold)}
+    @keyframes spin{to{transform:rotate(360deg)}}
+
+    section{padding:96px 0;position:relative}
+    .sectionHead{display:flex;align-items:end;justify-content:space-between;gap:26px;margin-bottom:34px}
+    .sectionHead h2{font-family:'Cormorant Garamond';font-size:clamp(38px,5vw,72px);line-height:.95;letter-spacing:-.04em;max-width:720px}
+    .sectionHead p{color:#d6c6cf;line-height:1.75;max-width:430px}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,var(--rose),var(--gold),transparent);opacity:.65;margin:12px 0 34px;position:relative}.divider:after{content:"";position:absolute;left:50%;top:-5px;width:10px;height:10px;border-radius:50%;background:var(--rose2);box-shadow:0 0 20px var(--rose2)}
+
+    .trustGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .trustCard,.serviceCard,.reviewCard,.faqItem,.contactBox{
+      background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.045));
+      border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);box-shadow:0 22px 70px rgba(0,0,0,.24);backdrop-filter:blur(18px);position:relative;overflow:hidden;
+    }
+    .trustCard:before,.serviceCard:before,.reviewCard:before,.contactBox:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,92,168,.16),transparent 36%,rgba(231,199,132,.11));opacity:0;transition:.35s}
+    .trustCard:hover:before,.serviceCard:hover:before,.reviewCard:hover:before,.contactBox:hover:before{opacity:1}
+    .trustCard{padding:24px}.trustCard b{font-size:28px;color:white}.trustCard span{display:block;color:#d9c8cf;margin-top:8px;font-size:13px;line-height:1.55}
+
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .serviceCard{padding:28px;min-height:210px;transition:.35s ease}.serviceCard:hover{transform:translateY(-8px);box-shadow:0 34px 90px rgba(255,92,168,.13)}
+    .icon{width:48px;height:48px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(255,92,168,.28),rgba(231,199,132,.18));border:1px solid rgba(255,255,255,.16);margin-bottom:20px;font-size:22px}
+    .serviceCard h3{font-family:'Cormorant Garamond';font-size:31px;margin-bottom:10px}.serviceCard p{color:#d6c6cf;line-height:1.7;font-size:14px}
+
+    .beforeAfter{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+    .baCard{min-height:430px;border-radius:36px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,.15);box-shadow:var(--shadow)}
+    .baCard img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05) contrast(1.03);transition:1s ease}.baCard:hover img{transform:scale(1.07)}
+    .baCard .label{position:absolute;left:22px;bottom:22px;padding:12px 16px;border-radius:999px;background:rgba(12,6,10,.66);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(16px);font-weight:800}
+
+    .gallery{display:grid;grid-template-columns:1.1fr .8fr .8fr;grid-auto-rows:250px;gap:15px}
+    .gallery figure{border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.13);position:relative;box-shadow:0 20px 70px rgba(0,0,0,.22)}
+    .gallery figure:nth-child(1){grid-row:span 2}.gallery img{width:100%;height:100%;object-fit:cover;transition:.9s ease}.gallery figure:hover img{transform:scale(1.08)}
+    .gallery figure:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.45));opacity:.7}
+
+    .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.reviewCard{padding:26px}.stars{color:var(--gold);letter-spacing:2px;margin-bottom:14px}.reviewCard p{color:#e8dce2;line-height:1.75}.reviewCard strong{display:block;margin-top:18px;color:white}.reviewCard small{color:#c9b8c1}
+
+    .ctaBand{padding:52px;border-radius:40px;background:linear-gradient(135deg,rgba(255,92,168,.18),rgba(255,255,255,.075),rgba(231,199,132,.14));border:1px solid rgba(255,255,255,.15);box-shadow:var(--shadow);display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center;overflow:hidden;position:relative}.ctaBand:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(255,92,168,.2);filter:blur(60px);right:-120px;top:-120px}.ctaBand h2{font-family:'Cormorant Garamond';font-size:clamp(40px,5vw,76px);line-height:.95}.ctaBand p{color:#e3d1da;line-height:1.8;margin-top:14px}
+
+    .faqGrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.faqItem{padding:22px}.faqItem h3{font-size:17px;margin-bottom:9px}.faqItem p{color:#d5c4cc;line-height:1.65;font-size:14px}
+
+    .contactGrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}.contactBox{padding:30px}.contactLine{display:flex;gap:13px;align-items:flex-start;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}.contactLine:last-child{border-bottom:0}.contactLine b{display:block;margin-bottom:5px}.contactLine span,.contactLine a{color:#d6c6cf;font-size:14px;line-height:1.5}.map{min-height:470px;border-radius:32px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:var(--shadow)}.map iframe{width:100%;height:100%;border:0;filter:grayscale(.28) contrast(1.08)}
+
+    footer{padding:38px 0;border-top:1px solid rgba(255,255,255,.1);color:#cbbac4}.footerRow{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footerRow small{color:#a995a0}
+
+    .floatActions{position:fixed;right:18px;bottom:18px;z-index:55;display:grid;gap:11px}.floatActions a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--rose2),var(--gold));color:#17080f;font-weight:900;box-shadow:0 18px 48px rgba(255,92,168,.32);border:1px solid rgba(255,255,255,.22);transition:.25s}.floatActions a:hover{transform:translateY(-4px) scale(1.04)}
+
+    .reveal{opacity:0;transform:translateY(28px);transition:.8s cubic-bezier(.2,.9,.2,1)}.reveal.show{opacity:1;transform:none}
+
+    @media(max-width:980px){
+      nav{display:none}.heroGrid,.contactGrid,.ctaBand{grid-template-columns:1fr}.heroCardWrap{min-height:520px}.portraitCard{inset:0;min-height:510px;transform:none}.ratingBadge{right:14px}.trustGrid,.services,.reviews{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.sectionHead{display:block}.sectionHead p{margin-top:16px}.beforeAfter{grid-template-columns:1fr}
+    }
+    @media(max-width:620px){
+      .container{width:min(100% - 26px,1180px)}.topbar{top:10px;border-radius:24px}.brand span{max-width:190px;line-height:1.25}.hero{padding-top:112px}.heroGrid{gap:26px}h1{font-size:58px}.heroLead{font-size:15px}.ctaRow .btn{width:100%;padding:15px 16px}.heroCardWrap{min-height:455px}.portraitCard{min-height:445px;border-radius:30px}.serviceRibbon{grid-template-columns:1fr;left:14px;right:14px;bottom:14px}.ratingBadge{top:18px;right:18px;padding:13px 15px}.ratingBadge b{font-size:25px}.trustGrid,.services,.reviews,.faqGrid,.gallery{grid-template-columns:1fr}.gallery{grid-auto-rows:230px}.gallery figure:nth-child(1){grid-row:span 1}.baCard{min-height:330px}.ctaBand{padding:30px;border-radius:30px}section{padding:70px 0}.floatActions{right:12px;bottom:12px}.floatActions a{width:51px;height:51px}.map{min-height:360px}
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora"></div>
+  <div class="cursorGlow" id="cursorGlow"></div>
+  <div class="sparkles" id="sparkles"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home"><span class="brandMark">A</span><span>Dursun Ayşe<br>Hair Makeup Studio</span></a>
+    <nav>
+      <a href="#services">Hizmetler</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#reviews">Yorumlar</a>
+      <a href="#contact">İletişim</a>
+      <a class="navCta" href="https://wa.me/905524387986?text=Merhaba%20Dursun%20Ay%C5%9Fe%20Hair%20Makeup%20Studio%20randevu%20almak%20istiyorum" target="_blank">Randevu Al</a>
+    </nav>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container heroGrid">
+      <div class="heroText reveal">
+        <span class="eyebrow">Kartal Cumhuriyet Mahallesi</span>
+        <h1><span class="gradientText">Dursun Ayşe</span><br>Hair Makeup Studio</h1>
+        <p class="heroLead">Saç boyama ombre keratin kaynak topuz makyaj manikür kaş ve bakım hizmetlerinde zarif detaylarla hazırlanmış premium salon deneyimi</p>
+        <div class="ctaRow">
+          <a class="btn primary magnetic" href="https://wa.me/905524387986?text=Merhaba%20randevu%20almak%20istiyorum" target="_blank">WhatsApp Randevu</a>
+          <a class="btn secondary magnetic" href="tel:+905524387986">Hemen Ara</a>
+          <a class="btn secondary magnetic" href="https://www.instagram.com/aysehairbeauty/" target="_blank">Instagram</a>
+        </div>
+      </div>
+      <div class="heroCardWrap reveal">
+        <div class="orbit"></div><div class="orbit two"></div>
+        <div class="portraitCard">
+          <div class="serviceRibbon">
+            <div class="mini"><strong>Ombre & Işıltı</strong><span>Yumuşak geçişli premium renk</span></div>
+            <div class="mini"><strong>Keratin Bakım</strong><span>Parlak pürüzsüz saç hissi</span></div>
+            <div class="mini"><strong>Makyaj & Topuz</strong><span>Özel gün hazırlığı</span></div>
+          </div>
+        </div>
+        <div class="ratingBadge"><b>4,9</b><small>118 Google yorumu</small></div>
+      </div>
+    </div>
+  </main>
+
+  <section>
+    <div class="container">
+      <div class="trustGrid reveal">
+        <div class="trustCard"><b>4,9</b><span>yüksek müşteri memnuniyeti</span></div>
+        <div class="trustCard"><b>118</b><span>güven veren yorum sayısı</span></div>
+        <div class="trustCard"><b>09:00</b><span>çoğu gün erken randevu imkanı</span></div>
+        <div class="trustCard"><b>Kartal</b><span>Cumhuriyet Mahallesi merkezi konum</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="sectionHead reveal">
+        <h2>saçtan makyaja kadar bütün görünüm tek stüdyoda</h2>
+        <p>Kesim renklendirme bakım şekillendirme ve güzellik uygulamaları aynı premium çizgide planlanır</p>
+      </div>
+      <div class="divider"></div>
+      <div class="services reveal">
+        <article class="serviceCard"><div class="icon">✦</div><h3>Saç Boyama</h3><p>Ten tonuna ve saç yapısına uygun doğal geçişli profesyonel renklendirme</p></article>
+        <article class="serviceCard"><div class="icon">◈</div><h3>Ombre & Işıltı</h3><p>Saçı yormadan daha canlı daha modern ve fotoğrafta güçlü duran renk etkisi</p></article>
+        <article class="serviceCard"><div class="icon">◇</div><h3>Keratin & Düzleştirme</h3><p>Kabarma kontrolü parlaklık ve daha kolay şekil alan pürüzsüz saç görünümü</p></article>
+        <article class="serviceCard"><div class="icon">✺</div><h3>Kaynak & Örgü</h3><p>Daha hacimli daha uzun ve dikkat çeken saç tasarımları</p></article>
+        <article class="serviceCard"><div class="icon">✧</div><h3>Makyaj & Topuz</h3><p>Düğün davet nişan çekim ve özel günler için zarif hazırlık</p></article>
+        <article class="serviceCard"><div class="icon">✦</div><h3>Manikür Kaş Ağda</h3><p>İple kaş alımı ağda manikür ve tamamlayıcı bakım hizmetleri</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sectionHead reveal">
+        <h2>rengi parlaklığı ve bitişi önce hissettirir</h2>
+        <p>Salon dili modern feminen ve bakımlı görünüm üzerine kurulu</p>
+      </div>
+      <div class="beforeAfter reveal">
+        <div class="baCard"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85" alt="premium saç bakımı"><span class="label">Renk & Bakım</span></div>
+        <div class="baCard"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=85" alt="kuaför stüdyo"><span class="label">Makyaj & Styling</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="sectionHead reveal">
+        <h2>galeri hissi sade ama pahalı dursun diye kuruldu</h2>
+        <p>İşletmenin kendi görselleri eklendiğinde burası direkt Instagram kalitesinde akar</p>
+      </div>
+      <div class="gallery reveal">
+        <figure><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=85" alt="saç stili"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1559599076-9c61d8e1b77e?auto=format&fit=crop&w=800&q=85" alt="ombre saç"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=800&q=85" alt="makyaj"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1523264766116-1e09b3145b84?auto=format&fit=crop&w=800&q=85" alt="manikür"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=800&q=85" alt="beauty salon"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="container">
+      <div class="sectionHead reveal">
+        <h2>yorum gücü müşteriye ilk saniyede güven verir</h2>
+        <p>4,9 puan ve 118 yorum salonun tercih edilme hissini büyütür</p>
+      </div>
+      <div class="reviews reveal">
+        <article class="reviewCard"><div class="stars">★★★★★</div><p>Saç rengi ve bakım sonucunda beklentimin üstünde bir görünüm aldım ilgi ve özen çok iyiydi</p><strong>Google yorumu</strong><small>müşteri deneyimi</small></article>
+        <article class="reviewCard"><div class="stars">★★★★★</div><p>Topuz ve makyaj için tercih ettim sonuç çok zarifti randevu süreci de rahattı</p><strong>Google yorumu</strong><small>özel gün hazırlığı</small></article>
+        <article class="reviewCard"><div class="stars">★★★★★</div><p>Kartal tarafında temiz ilgili ve güven veren bir kuaför arayanlara tavsiye ederim</p><strong>Google yorumu</strong><small>salon memnuniyeti</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="ctaBand reveal">
+        <div>
+          <h2>bugün saçını yenilemek için en hızlı yol WhatsApp</h2>
+          <p>Randevu saati hizmet detayı ve fiyat bilgisi için tek dokunuşla iletişime geç</p>
+        </div>
+        <div class="ctaRow">
+          <a class="btn primary magnetic" href="https://wa.me/905524387986?text=Merhaba%20Dursun%20Ay%C5%9Fe%20Hair%20Makeup%20Studio%20i%C3%A7in%20randevu%20almak%20istiyorum" target="_blank">Randevu Yaz</a>
+          <a class="btn secondary magnetic" href="tel:+905524387986">Telefon Et</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sectionHead reveal"><h2>sık sorulanlar</h2><p>müşterinin aklındaki temel sorulara hızlı cevap</p></div>
+      <div class="faqGrid reveal">
+        <div class="faqItem"><h3>Randevu almadan gidilir mi</h3><p>Yoğunluk değişebileceği için WhatsApp veya telefonla önceden randevu almak daha rahat olur</p></div>
+        <div class="faqItem"><h3>Hangi hizmetler var</h3><p>Saç boyama fön ombre perma keratin topuz makyaj manikür kaş ağda ve kaynak gibi hizmetler bulunur</p></div>
+        <div class="faqItem"><h3>Konum nerede</h3><p>Cumhuriyet Mahallesi İsmail Dede Caddesi No 29 Kartal İstanbul adresinde hizmet verilir</p></div>
+        <div class="faqItem"><h3>Instagramdan ulaşılır mı</h3><p>Instagram hesabı üzerinden işler incelenebilir ayrıca WhatsApp daha hızlı randevu akışı sağlar</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contactGrid">
+      <div class="contactBox reveal">
+        <div class="sectionHead" style="margin-bottom:12px"><h2>iletişim</h2></div>
+        <div class="contactLine"><b>☎</b><div><b>Telefon</b><a href="tel:+905524387986">0552 438 79 86</a></div></div>
+        <div class="contactLine"><b>⌖</b><div><b>Adres</b><span>Cumhuriyet İsmail Dede Cd No 29 Kartal İstanbul</span></div></div>
+        <div class="contactLine"><b>◎</b><div><b>Instagram</b><a href="https://www.instagram.com/aysehairbeauty/" target="_blank">@aysehairbeauty</a></div></div>
+        <div class="contactLine"><b>◷</b><div><b>Çalışma Saatleri</b><span>Cuma 09:00 20:00 Cumartesi 09:00 20:30 Pazar 10:15 19:30 Pazartesi 09:00 20:00 Salı kapalı Çarşamba 09:00 20:15 Perşembe 09:00 20:00</span></div></div>
+      </div>
+      <div class="map reveal">
+        <iframe title="Dursun Ayşe Hair Makeup Studio harita" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Cumhuriyet%2C%20%C4%B0smail%20Dede%20Cd.%20No%3A29%2C%2034876%20Kartal%2F%C4%B0stanbul&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footerRow">
+      <div><strong>Dursun Ayşe Hair Makeup Studio</strong><br><small>Kartal İstanbul premium kuaför ve güzellik stüdyosu</small></div>
+      <small>web tasarım digital studio tarafından hazırlandı</small>
+    </div>
+  </footer>
+
+  <div class="floatActions">
+    <a href="https://wa.me/905524387986?text=Merhaba%20randevu%20almak%20istiyorum" target="_blank" aria-label="WhatsApp">W</a>
+    <a href="tel:+905524387986" aria-label="Ara">☎</a>
+  </div>
+
+  <script>
+    const sparkleWrap=document.getElementById('sparkles');
+    for(let i=0;i<82;i++){
+      const s=document.createElement('span');
+      s.style.left=Math.random()*100+'%';
+      s.style.top=Math.random()*100+'%';
+      s.style.animationDelay=Math.random()*4+'s';
+      s.style.animationDuration=2+Math.random()*3+'s';
+      sparkleWrap.appendChild(s);
+    }
+
+    const glow=document.getElementById('cursorGlow');
+    window.addEventListener('mousemove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
+
+    let lastY=window.scrollY;
+    const bar=document.getElementById('topbar');
+    window.addEventListener('scroll',()=>{
+      const y=window.scrollY;
+      if(y>120 && y>lastY) bar.classList.add('hide'); else bar.classList.remove('hide');
+      lastY=y;
+    },{passive:true});
+
+    const io=new IntersectionObserver(entries=>{
+      entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})
+    },{threshold:.13});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+    document.querySelectorAll('.magnetic').forEach(btn=>{
+      btn.addEventListener('mousemove',e=>{
+        const r=btn.getBoundingClientRect();
+        const x=e.clientX-r.left-r.width/2;
+        const y=e.clientY-r.top-r.height/2;
+        btn.style.transform=`translate(${x*.12}px,${y*.16}px)`;
+      });
+      btn.addEventListener('mouseleave',()=>btn.style.transform='');
+    });
+
+    const heroCard=document.querySelector('.portraitCard');
+    window.addEventListener('scroll',()=>{
+      if(window.innerWidth>900){
+        const y=window.scrollY*.055;
+        heroCard.style.backgroundPosition=`center ${50+y}%`;
+      }
+    },{passive:true});
+  </script>
+</body>
+</html>
